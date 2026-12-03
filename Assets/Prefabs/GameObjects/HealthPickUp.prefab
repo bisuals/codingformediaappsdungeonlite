@@ -9,8 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7974534839049212351}
-  - component: {fileID: -7049768993922435766}
   - component: {fileID: 150009196897916976}
+  - component: {fileID: 3452343481495712173}
   m_Layer: 0
   m_Name: HealthPickUp
   m_TagString: Untagged
@@ -34,19 +34,6 @@ Transform:
   - {fileID: 6965366058094997111}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &-7049768993922435766
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6018892494503530135}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 94f9228acac5449259e7a342fb71151c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HealthPickup
-  healPercentage: 0.25
 --- !u!65 &150009196897916976
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -68,6 +55,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.3585615, y: 0.9887908, z: 2.0721512}
   m_Center: {x: 0.0010332167, y: -0.005604595, z: 0.03743565}
+--- !u!114 &3452343481495712173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6018892494503530135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e295c8fb99d867943bc9dde2efe63e0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &7939828199613849224
 GameObject:
   m_ObjectHideFlags: 0
@@ -114,11 +113,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 859fa2adad8748b42b3d35462ddb4fff, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2.0324
+      value: 9.151896
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 859fa2adad8748b42b3d35462ddb4fff, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2.0324
+      value: 2.0649183
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 859fa2adad8748b42b3d35462ddb4fff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -126,11 +125,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 859fa2adad8748b42b3d35462ddb4fff, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.185
+      value: 0.7437
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 859fa2adad8748b42b3d35462ddb4fff, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.39
+      value: -0.399
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 859fa2adad8748b42b3d35462ddb4fff, type: 3}
       propertyPath: m_LocalRotation.w
