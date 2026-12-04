@@ -11,7 +11,7 @@ public class DungeonGenerator : MonoBehaviour
     public GameObject treasureRoomPrefab;
 
     [Header("Generator Settings")]
-    public float roomSize = 20f;
+    public float roomSize = 40f;
     private Vector3 nextSpawnPos = Vector3.zero;
 
     // A queue tracking what room types are coming up next
